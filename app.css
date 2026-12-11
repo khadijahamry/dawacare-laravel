@@ -1,0 +1,4 @@
+body {
+    background-image: linear-gradient(rgba(11, 19, 43, 0.82), rgba(11, 19, 43, 0.92)), 
+                      url("../images/bg.PNG") !important;
+}
